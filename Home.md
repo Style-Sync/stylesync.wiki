@@ -26,7 +26,7 @@
 | 스타일링 | TailwindCSS + Shadcn/ui |
 | 상태관리 | Zustand |
 | 백엔드/DB | Supabase (Auth, PostgreSQL) |
-| AI 추론 | OpenAI GPT-4o |
+| AI 추론 | Grok AI |
 | 패키지 매니저 | pnpm v10.33.0 |
 | 배포 | Vercel |
 
